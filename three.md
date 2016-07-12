@@ -12,7 +12,7 @@
 2. Apple
 3. sutoroberi-
 
-![hogehoge](images/hogehoge.png "hogehoge")
+![hogehoge](images/hogehoge.png "hogehoge")  
 ![hogehoge2](https://github.com/ITEX04/miyake/wiki/images/hogehoge.png)
 
 
