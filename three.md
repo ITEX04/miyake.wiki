@@ -12,5 +12,5 @@
 2. Apple
 3. sutoroberi-
 
-[hogehoge](images/hogehoge.png "hogehoge")
+![hogehoge](images/hogehoge.png "hogehoge")
 
